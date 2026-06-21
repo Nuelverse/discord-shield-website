@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discord Shield protects Web3 communities from phishing attacks, impersonators, and server takeovers — with 2FA-gated controls and a five-pass link scanner.">
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="Discord Shield — Security Bot for Web3 Communities">
+  <meta property="og:description" content="Five-pass link scanner, 2FA-gated controls, panic mode, and full audit trail. Built for DeFi protocols and Web3 communities.">
+  <meta property="og:url"         content="https://discord-shield.vercel.app">
+
+  <!-- Twitter -->
+  <meta name="twitter:card"        content="summary">
+  <meta name="twitter:title"       content="Discord Shield — Security Bot for Web3 Communities">
+  <meta name="twitter:description" content="Five-pass link scanner, 2FA-gated controls, panic mode, and full audit trail.">
+  <meta name="twitter:site"        content="@nuelverse">
+
+  <title>Discord Shield — Security Bot for Web3 Communities</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       NAV
+       ============================================================ -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">Discord Shield</a>
+      <div class="nav__links">
+        <a href="https://github.com/Nuelverse/Discord-Shield-Security-Bot"
+           target="_blank" rel="noopener noreferrer" class="nav__link">GitHub</a>
+        <a href="#contact" class="btn btn--primary btn--sm">Get it deployed</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="hero__headline">One phishing link.<br>That's all it takes.</h1>
+      <p class="hero__stats">5 detection passes &nbsp;·&nbsp; 2FA-gated controls &nbsp;·&nbsp; MIT licensed &nbsp;·&nbsp; Open source</p>
+      <p class="hero__sub">Discord Shield protects Web3 communities from phishing attacks, impersonators, and server takeovers — with 2FA-gated controls and a five-pass link scanner built to catch what other bots miss.</p>
+      <div class="hero__ctas">
+        <a href="https://github.com/Nuelverse/Discord-Shield-Security-Bot"
+           target="_blank" rel="noopener noreferrer" class="btn btn--outline">View on GitHub</a>
+        <a href="#contact" class="btn btn--primary">Get it deployed</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTEXT BANNER
+       ============================================================ -->
+  <div class="context-banner">
+    <div class="container">
+      <p>Pre-deposit launches, token events, and airdrop campaigns are when Discord attacks spike. Discord Shield was built for exactly these moments.</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       FEATURES
+       ============================================================ -->
+  <section class="features" id="features">
+    <div class="container">
+      <span class="section-label">Security Features</span>
+      <h2 class="features__heading">Everything your server needs to stay secure</h2>
+      <div class="features__grid">
+
+        <!-- Five-Pass Link Scanner -->
+        <div class="feature-card">
+          <svg class="feature-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.35-4.35"/>
+          </svg>
+          <h3 class="feature-card__title">Five-Pass Link Scanner</h3>
+          <p class="feature-card__desc">Catches percent-encoded, Unicode-spoofed, markdown-split, and obfuscated URLs that standard bots miss entirely.</p>
+        </div>
+
+        <!-- 2FA-Gated Controls -->
+        <div class="feature-card">
+          <svg class="feature-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+          <h3 class="feature-card__title">2FA-Gated Controls</h3>
+          <p class="feature-card__desc">Every sensitive command requires a live TOTP code. No session auth, no exceptions. Credentials alone are never enough.</p>
+        </div>
+
+        <!-- Name Filter -->
+        <div class="feature-card">
+          <svg class="feature-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <line x1="17" y1="8" x2="23" y2="14"/>
+            <line x1="23" y1="8" x2="17" y2="14"/>
+          </svg>
+          <h3 class="feature-card__title">Name Filter</h3>
+          <p class="feature-card__desc">Auto-bans or kicks members impersonating support staff, admins, or wallet apps the moment they join — before they reach anyone.</p>
+        </div>
+
+        <!-- Webhook Protection -->
+        <div class="feature-card">
+          <svg class="feature-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          <h3 class="feature-card__title">Webhook Protection</h3>
+          <p class="feature-card__desc">Deletes unauthorized webhooks the moment they appear. Webhook hijacking is one of the most common impersonation vectors.</p>
+        </div>
+
+        <!-- Panic Mode -->
+        <div class="feature-card">
+          <svg class="feature-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+          </svg>
+          <h3 class="feature-card__title">Panic Mode</h3>
+          <p class="feature-card__desc">Full server lockdown in seconds. Backs up all permissions, strips dangerous roles, locks every channel. Restores cleanly with one command.</p>
+        </div>
+
+        <!-- Full Audit Trail -->
+        <div class="feature-card">
+          <svg class="feature-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+            <polyline points="10 9 9 9 8 9"/>
+          </svg>
+          <h3 class="feature-card__title">Full Audit Trail</h3>
+          <p class="feature-card__desc">Every security event logged as a structured embed to your designated channel. Actor, action, timestamp — nothing unrecorded.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       LINK SCANNER DETAIL
+       ============================================================ -->
+  <section class="scanner-detail" id="scanner">
+    <div class="container">
+      <span class="section-label">Link Intelligence</span>
+      <h2 class="scanner-detail__heading">Built to catch what others miss.</h2>
+      <p class="scanner-detail__sub">Standard link filters scan visible text. Discord Shield runs five detection passes — including deep normalization that reconstructs URLs attackers have deliberately broken, encoded, or disguised.</p>
+      <div class="scanner-detail__table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Evasion Technique</th>
+              <th>Example</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Percent-encoded domains</td>
+              <td><code>%64%69%73%63%6f%72%64.gg</code> → <code>discord.gg</code></td>
+            </tr>
+            <tr>
+              <td>Double-encoded domains</td>
+              <td><code>%2564%2569%736...</code> decoded twice to reveal the real domain</td>
+            </tr>
+            <tr>
+              <td>Unicode lookalike characters</td>
+              <td><code>｡</code> (U+FF61) replacing <code>.</code> &nbsp;·&nbsp; <code>⁄</code> (U+2044) replacing <code>/</code></td>
+            </tr>
+            <tr>
+              <td>Zero-width invisible chars</td>
+              <td><code>disc​ord.gg</code> with U+200B injected to break pattern matching</td>
+            </tr>
+            <tr>
+              <td>Markdown hyperlinks</td>
+              <td><code>[Click here for support](https://phishing.com)</code></td>
+            </tr>
+            <tr>
+              <td>Split URLs across newlines</td>
+              <td><code>ht</code> + newline + <code>tps://evil.com</code></td>
+            </tr>
+            <tr>
+              <td>Mixed-case protocols</td>
+              <td><code>dIsCoRd://</code> &nbsp;·&nbsp; <code>hTtPs://</code></td>
+            </tr>
+            <tr>
+              <td>Bare shortener domains</td>
+              <td><code>bit.ly/abc123</code> &nbsp;·&nbsp; <code>t.me/fakeadmin</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BUILT FOR WEB3
+       ============================================================ -->
+  <section class="web3-section" id="web3">
+    <div class="container">
+      <span class="section-label">Why Web3</span>
+      <h2 class="web3-section__heading">Built for communities with something to protect</h2>
+      <div class="web3-section__content">
+
+        <div class="web3-section__para">
+          <h3>Pre-deposit windows</h3>
+          <p>The 72 hours before a pre-deposit or token launch are the highest-risk window for any DeFi community. Attackers monitor announcements and time phishing campaigns to coincide with activity peaks — when members are most likely to click, connect wallets, and act fast.</p>
+        </div>
+
+        <div class="web3-section__para">
+          <h3>Token launches and airdrops</h3>
+          <p>Airdrop campaigns bring an influx of new members who don't know your team, your admins, or your support workflow. Impersonators exploit that confusion. Discord Shield filters suspicious usernames on join and deletes unauthorized links before they reach anyone — without waiting for a moderator.</p>
+        </div>
+
+        <div class="web3-section__para">
+          <h3>Trust is the product</h3>
+          <p>One successful phishing link in a DeFi community doesn't just drain wallets — it erodes the credibility of the entire protocol. Users who got hit rarely come back, and they tell others. The cost of a single incident dwarfs the cost of prevention. Discord Shield is infrastructure, not a nice-to-have.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       OPEN SOURCE
+       ============================================================ -->
+  <section class="open-source" id="open-source">
+    <div class="container">
+      <div class="open-source__inner">
+
+        <div>
+          <span class="section-label">MIT Licensed</span>
+          <h2 class="open-source__heading">Open source. Verifiable.</h2>
+          <p class="open-source__sub">The full source code is public. Read it, audit it, fork it. No black boxes protecting your community — you can see exactly what runs on your server.</p>
+          <div class="open-source__cta">
+            <a href="https://github.com/Nuelverse/Discord-Shield-Security-Bot"
+               target="_blank" rel="noopener noreferrer" class="btn btn--outline">View Source on GitHub</a>
+          </div>
+          <p class="open-source__license">Licensed under the MIT License. Free to use, deploy, and modify.</p>
+        </div>
+
+        <div>
+          <p class="code-block-label">Environment setup &nbsp;<code>.env</code></p>
+          <pre class="code-block"><span class="comment"># Required</span>
+<span class="key">BOT_TOKEN</span>=your_discord_bot_token_here
+<span class="key">MASTER_USER_ID</span>=your_discord_user_id_here
+
+<span class="comment"># Optional</span>
+<span class="key">DEBUG_GUILD_ID</span>=
+<span class="key">DATABASE_PATH</span>=</pre>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BUILT BY
+       ============================================================ -->
+  <section class="built-by" id="author">
+    <div class="container">
+      <h2 class="built-by__heading">Built by Nuelverse</h2>
+      <p class="built-by__sub">Web3 community manager and builder. Working at the intersection of community, security, and on-chain tooling.</p>
+      <div class="built-by__links">
+        <a href="https://github.com/Nuelverse"   target="_blank" rel="noopener noreferrer" class="built-by__link">GitHub</a>
+        <a href="https://x.com/nuelverse"        target="_blank" rel="noopener noreferrer" class="built-by__link">X / Twitter</a>
+        <a href="https://dune.com/nuelverse"     target="_blank" rel="noopener noreferrer" class="built-by__link">Dune Analytics</a>
+      </div>
+      <p class="built-by__avail">Available for deployment, customization, and ongoing maintenance.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT / CTA
+       ============================================================ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <span class="section-label">Get Started</span>
+      <h2 class="contact__heading">Protect your community<br>before the next launch.</h2>
+      <p class="contact__sub">Discord Shield is deployed by the author directly — configured for your server, your team structure, and your security requirements. Reach out through any of the channels below.</p>
+      <div class="contact__methods">
+
+        <div class="contact__method">
+          <p class="contact__method-label">X / Twitter</p>
+          <a href="https://x.com/nuelverse" target="_blank" rel="noopener noreferrer">@nuelverse</a>
+        </div>
+
+        <div class="contact__method">
+          <p class="contact__method-label">GitHub</p>
+          <a href="https://github.com/Nuelverse" target="_blank" rel="noopener noreferrer">github.com/Nuelverse</a>
+        </div>
+
+        <div class="contact__method">
+          <p class="contact__method-label">Email</p>
+          <a href="mailto:nuelverseweb3@gmail.com">nuelverseweb3@gmail.com</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Discord Shield &nbsp;·&nbsp; MIT License &nbsp;·&nbsp; Built by Nuelverse</p>
+      <a href="https://github.com/Nuelverse/Discord-Shield-Security-Bot"
+         target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
