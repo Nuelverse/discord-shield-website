@@ -2,428 +2,424 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Discord Shield protects Web3 communities from phishing attacks, impersonators, and server takeovers — built for token launches, pre-deposits, and airdrop campaigns.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hodor — I hold the door to your Discord server</title>
+  <meta name="description" content="Hodor is a self-hosted Discord security bot for web3 communities. You list the domains that are yours and it removes everything else. Every command that can change security state needs a live 2FA code.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://nuelverse.github.io/discord-shield-website/">
+
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Discord Shield — Security Infrastructure for Web3 Communities">
-  <meta property="og:description"
-    content="Five-pass link scanner, 2FA-gated controls, panic mode, and full audit trail. Serious security for DeFi protocols.">
-  <meta property="og:url" content="https://nuelverse.github.io/discord-shield-website">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Discord Shield — Security Infrastructure for Web3 Communities">
-  <meta name="twitter:description"
-    content="Five-pass link scanner, 2FA-gated controls, panic mode, and full audit trail.">
-  <meta name="twitter:site" content="@nuelverse">
-  <title>Discord Shield — Security Infrastructure for Web3 Communities</title>
+  <meta property="og:site_name" content="Hodor">
+  <meta property="og:title" content="Hodor — I hold the door to your Discord server">
+  <meta property="og:description" content="Hodor is a self-hosted Discord security bot for web3 communities. You list the domains that are yours and it removes everything else. Every command that can change security state needs a live 2FA code.">
+  <meta property="og:url" content="https://nuelverse.github.io/discord-shield-website/">
+  <meta property="og:image" content="https://nuelverse.github.io/discord-shield-website/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hodor — I hold the door to your Discord server">
+  <meta name="twitter:description" content="Hodor is a self-hosted Discord security bot for web3 communities. You list the domains that are yours and it removes everything else. Every command that can change security state needs a live 2FA code.">
+  <meta name="twitter:image" content="https://nuelverse.github.io/discord-shield-website/og-image.png">
+  <meta name="theme-color" content="#e9e3cc">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Patrick+Hand&family=Architects+Daughter&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!-- NAV -->
-  <nav class="nav" id="nav">
-    <div class="container nav__inner">
-      <a href="#" class="nav__logo">Discord Shield</a>
-      <div class="nav__links">
-        <a href="https://github.com/Nuelverse/Discord-Shield-Security-Bot" target="_blank" rel="noopener noreferrer"
-          class="nav__link">GitHub</a>
-        <a href="#contact" class="btn btn--primary btn--sm">Get it deployed</a>
-      </div>
-    </div>
+  <!-- roughen filter: displaces only border layers, never text -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="rough">
+        <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="3" seed="4" result="n" />
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+
+      <symbol id="m-msg" viewBox="0 0 24 24">
+        <path d="M2 3h20v13H10l-5 5v-5H2z" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linejoin="round" />
+      </symbol>
+      <symbol id="m-click" viewBox="0 0 24 24">
+        <path d="M5 3l14 8-6 1.6L10 20z" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linejoin="round" />
+      </symbol>
+      <symbol id="m-roles" viewBox="0 0 24 24">
+        <circle cx="9" cy="8" r="3.6" fill="none" stroke="currentColor" stroke-width="2.2" />
+        <path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" />
+        <path d="M17 5l5 5M22 5l-5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="m-door" viewBox="0 0 24 24">
+        <rect x="7" y="3" width="11" height="18" rx="1.5" fill="none" stroke="currentColor" stroke-width="2.2" />
+        <path d="M3 21h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+        <circle cx="15" cy="12" r="1.3" fill="currentColor" />
+      </symbol>
+      <symbol id="m-book" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2.2" />
+        <path d="M7 3v18" stroke="currentColor" stroke-width="2" />
+        <path d="M11 9h6M11 14h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="m-lock" viewBox="0 0 24 24">
+        <rect x="4" y="10" width="16" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2.2" />
+        <path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2.2" />
+      </symbol>
+      <symbol id="m-eye" viewBox="0 0 24 24">
+        <path d="M1.6 12S5.6 5 12 5s10.4 7 10.4 7-4 7-10.4 7S1.6 12 1.6 12z" fill="none" stroke="currentColor"
+          stroke-width="2.2" stroke-linejoin="round" />
+        <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2.2" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="rule-v"></div>
+
+  <nav class="tabs">
+    <a class="tab" href="#top">the door</a>
+    <a class="tab" href="#what">what i do</a>
+    <a class="tab" href="#incident">03:12</a>
+    <a class="tab" href="#take">take me</a>
   </nav>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="container">
-      <span class="eyebrow">Discord Server Security</span>
-      <h1 class="hero__h">One phishing link.<br>That's all it takes.</h1>
-      <p class="hero__sub">Discord Shield protects Web3 communities from phishing attacks, impersonators, and server
-        takeovers — built for the moments that matter most.</p>
-      <div class="hero_tas">
-        <a href="https://github.com/Nuelverse/Discord-Shield-Security-Bot" target="_blank" rel="noopener noreferrer"
-          class="btn btn--ghost">View on GitHub</a>
-        <a href="#contact" class="btn btn--primary">Get it deployed</a>
-      </div>
-      <p class="hero__meta">5 detection passes &nbsp;·&nbsp; 2FA-gated controls &nbsp;·&nbsp; MIT licensed &nbsp;·&nbsp;
-        Open source</p>
-    </div>
-  </section>
+  <div class="wrap" id="top">
 
-  <!-- STATS STRIP -->
-  <div class="stats-strip">
-    <div class="container stats-strip__inner">
-      <div class="stat">
-        <span class="stat__n">15+</span>
-        <span class="stat__l">Evasion techniques detected</span>
-      </div>
-      <div class="stat__div"></div>
-      <div class="stat">
-        <span class="stat__n">5-Pass</span>
-        <span class="stat__l">Link scanning engine</span>
-      </div>
-      <div class="stat__div"></div>
-      <div class="stat">
-        <span class="stat__n">100%</span>
-        <span class="stat__l">Sensitive commands require 2FA</span>
-      </div>
-      <div class="stat__div"></div>
-      <div class="stat">
-        <span class="stat__n">&lt;60s</span>
-        <span class="stat__l">Full server panic lockdown</span>
-      </div>
-    </div>
-  </div>
+    <!-- ============ MASTHEAD ============ -->
+    <header class="masthead">
+      <figure class="scene">
+        <svg viewBox="0 0 340 300" fill="none">
+          <path d="M12 272h316" stroke="#1f1d1a" stroke-width="3.5" stroke-linecap="round" />
+          <g stroke="#1f1d1a" stroke-width="3" stroke-linecap="round" opacity=".9">
+            <path d="M282 104l16-9" /><path d="M284 116l18 1" /><path d="M281 92l11-15" />
+            <path d="M282 186l16-9" /><path d="M284 198l18 1" /><path d="M281 174l11-15" />
+            <path d="M283 246l15-8" /><path d="M285 257l17 1" />
+          </g>
+          <g fill="#1f1d1a" opacity=".9">
+            <circle cx="312" cy="106" r="7" />
+            <circle cx="313" cy="188" r="6" />
+            <circle cx="311" cy="252" r="5" />
+          </g>
+          <rect x="176" y="40" width="96" height="232" rx="4" fill="#e8d9a8" stroke="#1f1d1a" stroke-width="3.5" />
+          <g stroke="#1f1d1a" stroke-width="2" opacity=".55">
+            <path d="M200 44v224" /><path d="M224 44v224" /><path d="M248 44v224" />
+          </g>
+          <rect x="176" y="76" width="96" height="17" fill="#1f1d1a" opacity=".88" />
+          <rect x="176" y="214" width="96" height="17" fill="#1f1d1a" opacity=".88" />
+          <circle cx="266" cy="152" r="5.5" fill="#1f1d1a" />
+          <g stroke="#2c5fa8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <path d="M148 128 L120 176" stroke-width="30" />
+            <path d="M119 179 L96 214 L72 258" stroke-width="17" />
+            <path d="M129 182 L118 224 L112 262" stroke-width="17" />
+            <path d="M152 124 L172 108" stroke-width="14" />
+            <path d="M150 146 L172 152" stroke-width="14" />
+          </g>
+          <circle cx="150" cy="104" r="20" fill="#2c5fa8" />
+          <g fill="#e8d9a8" stroke="#1f1d1a" stroke-width="2.5">
+            <rect x="168" y="99" width="15" height="19" rx="5" />
+            <rect x="168" y="143" width="15" height="19" rx="5" />
+          </g>
+          <g stroke="#d1554f" stroke-width="3" stroke-linecap="round">
+            <path d="M104 84l-14-12" /><path d="M118 74l-6-16" /><path d="M92 104l-18-5" />
+          </g>
+        </svg>
+      </figure>
 
-  <!-- SECURITY BLOCK (dark) -->
-  <section class="security" id="features">
-    <div class="container">
-
-      <div class="sec-header">
-        <span class="eyebrow">Security Features</span>
-        <h2>Everything your server needs to stay secure.</h2>
+      <div class="lockup">
+        <h1>Ho<span class="d">dor</span></h1>
+        <svg class="underline" width="330" height="16" viewBox="0 0 330 16" fill="none">
+          <path d="M3 10c40-7 78 4 118-1s76-7 116-1 62 7 90 2" stroke="#d99a24" stroke-width="4"
+            stroke-linecap="round" />
+        </svg>
+        <div class="tagline">hiii — friends call me Hodor.</div>
+        <p class="blurb">i hold the door to your discord server. i combine multi-factor authentication, advanced link
+          scanning, automated name filtering, webhook protection, and full-server panic lockdown — all controlled
+          through a strict 2FA-gated permission hierarchy.</p>
       </div>
+    </header>
 
-      <div class="feat-grid">
-        <div class="feat">
-          <svg class="feat__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="11" cy="11" r="8" />
-            <path d="m21 21-4.35-4.35" />
-          </svg>
-          <h3>Five-Pass Link Scanner</h3>
-          <p>Catches percent-encoded, Unicode-spoofed, markdown-split, and obfuscated URLs that standard bots miss
-            entirely. Reconstructs URLs attackers have deliberately broken.</p>
-        </div>
-        <div class="feat">
-          <svg class="feat__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="3" y="11" width="18" height="11" rx="2" />
-            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-            <circle cx="12" cy="16" r="1" fill="currentColor" stroke="none" />
-          </svg>
-          <h3>2FA-Gated Controls</h3>
-          <p>Every sensitive command requires a live TOTP code at execution time. No session auth. No exceptions.
-            Credentials alone are never enough to trigger destructive actions.</p>
-        </div>
-        <div class="feat">
-          <svg class="feat__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-            <circle cx="9" cy="7" r="4" />
-            <line x1="17" y1="8" x2="23" y2="14" />
-            <line x1="23" y1="8" x2="17" y2="14" />
-          </svg>
-          <h3>Name Filter</h3>
-          <p>Auto-bans or kicks members impersonating support, admins, or wallet apps the moment they join — before they
-            reach anyone in your server.</p>
-        </div>
-        <div class="feat">
-          <svg class="feat__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-            <path d="M9 12l2 2 4-4" />
-          </svg>
-          <h3>Webhook Protection</h3>
-          <p>Deletes unauthorized webhooks the moment they appear. Webhook hijacking is one of the most common
-            impersonation vectors in Web3 communities.</p>
-        </div>
-        <div class="feat">
-          <svg class="feat__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
-          </svg>
-          <h3>Panic Mode</h3>
-          <p>Full server lockdown in seconds. Backs up all permissions, strips dangerous roles, locks every channel.
-            Restores cleanly with one command when the threat is over.</p>
-        </div>
-        <div class="feat">
-          <svg class="feat__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-            <polyline points="14 2 14 8 20 8" />
-            <line x1="16" y1="13" x2="8" y2="13" />
-            <line x1="16" y1="17" x2="8" y2="17" />
-          </svg>
-          <h3>Full Audit Trail</h3>
-          <p>Every security event logged as a structured embed in your designated channel. Actor, action, timestamp —
-            nothing unrecorded, nothing ambiguous.</p>
-        </div>
-      </div>
+    <!-- ============ WHAT I DO ============ -->
+    <section id="what">
+      <h2 class="sec">what i do</h2>
 
-      <!-- Scanner -->
-      <div class="scanner" id="scanner">
-        <div class="scanner__intro">
-          <span class="eyebrow">Link Intelligence</span>
-          <h2>Built to catch<br>what others miss.</h2>
-          <p>Standard link filters scan visible text. Discord Shield runs five detection passes — including deep
-            normalization that reconstructs URLs attackers have deliberately broken, encoded, or disguised.</p>
-        </div>
-        <div class="table-wrap">
-          <table class="scanner-table">
-            <thead>
-              <tr>
-                <th>Evasion Technique</th>
-                <th>Example</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Percent-encoded domains</td>
-                <td><code>%64%69%73%63%6f%72%64.gg</code> → <code>discord.gg</code></td>
-              </tr>
-              <tr>
-                <td>Double-encoded domains</td>
-                <td><code>%2564%2569%7336...</code> decoded twice to reveal the real domain</td>
-              </tr>
-              <tr>
-                <td>Unicode lookalike characters</td>
-                <td><code>｡</code> (U+FF61) replacing <code>.</code> &nbsp;·&nbsp; <code>⁄</code> (U+2044) replacing
-                  <code>/</code>
-                </td>
-              </tr>
-              <tr>
-                <td>Zero-width invisible chars</td>
-                <td><code>disc&#x200B;ord.gg</code> with U+200B injected to break pattern matching</td>
-              </tr>
-              <tr>
-                <td>Markdown hyperlinks</td>
-                <td><code>[Click here for support](https://phishing.com)</code></td>
-              </tr>
-              <tr>
-                <td>Split URLs across newlines</td>
-                <td><code>ht</code> + newline + <code>tps://evil.com</code></td>
-              </tr>
-              <tr>
-                <td>Mixed-case protocols</td>
-                <td><code>dIsCoRd://</code> &nbsp;·&nbsp; <code>hTtPs://</code></td>
-              </tr>
-              <tr>
-                <td>Bare shortener domains</td>
-                <td><code>bit.ly/abc123</code> &nbsp;·&nbsp; <code>t.me/fakeadmin</code></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
+      <div class="notes">
 
-      <!-- Trust -->
-      <div class="trust" id="trust">
-        <h2 class="trust__h">You're putting this bot on your server.<br>Here's why that's safe.</h2>
-        <div class="trust-grid">
-          <div class="trust-item">
-            <svg class="trust-check" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <circle cx="12" cy="12" r="11" stroke="#10b981" stroke-width="1.5" />
-              <path d="M7.5 12l3 3 6-6" stroke="#10b981" stroke-width="2" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg>
-            <strong>Fully open source</strong>
-            <p>Every line of code is public on GitHub. Read it, audit it, fork it. You decide if you trust it before you
-              deploy it.</p>
+        <div class="col">
+          <div class="note n-cream r1">
+            <span class="pin p-red"></span>
+            <h4>the link allowlist</h4>
+            <p>you list the domains that are actually yours. everything else i remove. my 5-pass scanner catches the
+              dressing-up simpler bots miss — encoding, unicode spoofing, split and disguised urls.</p>
+            <span class="scrib">the whole point ↑</span>
           </div>
-          <div class="trust-item">
-            <svg class="trust-check" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <circle cx="12" cy="12" r="11" stroke="#10b981" stroke-width="1.5" />
-              <path d="M7.5 12l3 3 6-6" stroke="#10b981" stroke-width="2" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg>
-            <strong>No external dependencies on sensitive data</strong>
-            <p>Discord Shield stores everything locally in SQLite on your own infrastructure. No cloud database, no
-              third-party API holding your server's data. Your configuration never leaves your server.</p>
-          </div>
-          <div class="trust-item">
-            <svg class="trust-check" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <circle cx="12" cy="12" r="11" stroke="#10b981" stroke-width="1.5" />
-              <path d="M7.5 12l3 3 6-6" stroke="#10b981" stroke-width="2" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg>
-            <strong>Built by someone who knows the threats</strong>
-            <p>Discord Shield was built by a Web3 community manager who has managed communities through token launches,
-              and campaigns — and seen firsthand how attacks happen and what stops them.</p>
-          </div>
-        </div>
-      </div>
 
-    </div>
-  </section>
-
-  <!-- OPERATIONS BLOCK (light) -->
-  <section class="operations" id="how-it-works">
-    <div class="container">
-      <!-- 
-      <div class="ops-deploy">
-        <div class="ops-deploy__left">
-          <span class="eyebrow eyebrow--dark">Deployment</span>
-          <h2>Up and running<br>in minutes.</h2>
-          <p class="ops-sub">No dashboard. No SaaS subscription. Discord Shield runs on your infrastructure, configured
-            for your server.</p>
-          <div class="steps">
-            <div class="step">
-              <span class="step__n">01</span>
-              <div class="step__body">
-                <strong>Deploy the bot</strong>
-                <p>Add Discord Shield to your server. Fill in two environment variables. Run one command.</p>
-              </div>
-            </div>
-            <div class="step">
-              <span class="step__n">02</span>
-              <div class="step__body">
-                <strong>Set up your team</strong>
-                <p>Bot owner enables 2FA. Add link managers and announcers with their own TOTP codes. Takes under 10
-                  minutes.</p>
-              </div>
-            </div>
-            <div class="step">
-              <span class="step__n">03</span>
-              <div class="step__body">
-                <strong>Protection runs 24/7</strong>
-                <p>Link scanner monitors every message and edit. Name filter acts on join. Webhooks protected
-                  automatically. Nothing to maintain.</p>
-              </div>
-            <!-- </div>
-          </div>
-        </div> -->
-
-      <!-- <div class="ops-deploy__right" id="open-source">
-        <span class="eyebrow eyebrow--dark">MIT Licensed</span>
-        <h2>Open source.<br>Verifiable.</h2>
-        <p class="ops-sub">The full source code is public on GitHub. Read it, audit it, fork it. The MIT License means
-          anyone can use, fork, improve, and build on Discord Shield. No vendor lock-in.</p>
-        <a href="https://github.com/Nuelverse/Discord-Shield-Security-Bot" target="_blank" rel="noopener noreferrer"
-          class="btn btn--outline-dark">View Source on GitHub</a>
-        <div class="code-wrap">
-          <p class="code-label">.env.example</p>
-          <pre class="code-block"><span class="c"># Required — fill these in before running</span>
-<span class="k">BOT_TOKEN</span>=your_discord_bot_token_here
-<span class="k">MASTER_USER_ID</span>=your_discord_user_id_here
-
-<span class="c"># Optional — leave blank to use defaults</span>
-<span class="k">DEBUG_GUILD_ID</span>=
-<span class="k">DATABASE_PATH</span>=
-
-<span class="c"># 2FA is set up after first launch</span>
-<span class="c"># via the /create-2fa command</span></pre>
-        </div>
-        <!-- </div> -->
-    </div>
-
-    <!-- <div class="ops-web3" id="web3">
-        <span class="eyebrow eyebrow--dark">Built for Web3</span>
-        <h2>Built for communities<br>with something to protect.</h2>
-        <div class="ops-web3__cols">
-          <div class="web3-col">
-            <h3>Pre-deposit windows</h3>
-            <p>The 72 hours before a pre-deposit or token launch are the highest-risk window for any DeFi community.
-              Attackers monitor announcements and time phishing campaigns to coincide with activity peaks — when members
-              are most likely to click, connect wallets, and act fast.</p>
-          </div>
-          <div class="web3-col">
-            <h3>Token launches and airdrops</h3>
-            <p>Airdrop campaigns bring an influx of new members who do not know your team, your admins, or your support
-              workflow. Impersonators exploit that confusion. Discord Shield filters suspicious usernames on join and
-              deletes unauthorized links before they reach anyone.</p>
-          </div>
-          <div class="web3-col">
-            <h3>Trust is the product</h3>
-            <p>One successful phishing link in a DeFi community does not just drain wallets — it erodes the credibility
-              of the entire protocol. Users who get hit rarely come back, and they tell others. The cost of a single
-              incident dwarfs the cost of prevention.</p>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section> -->
-
-    <!-- CLOSER BLOCK (dark + grid) -->
-    <section class="closer" id="contact">
-      <div class="container">
-
-        <div class="closer__cta">
-          <span class="eyebrow">Get Started</span>
-          <h2>Protect your community<br>before the next launch.</h2>
-          <p>Discord Shield is deployed directly by the author — configured for your server, your team structure,
-            and your
-            security requirements.</p>
-          <div class="contact-row">
-            <div class="contact-card">
-              <span class="contact-card__p">X / Twitter</span>
-              <a href="https://x.com/nuelverse" target="_blank" rel="noopener noreferrer">@nuelverse</a>
-            </div>
-            <div class="contact-card">
-              <span class="contact-card__p">GitHub</span>
-              <a href="https://github.com/Nuelverse" target="_blank" rel="noopener noreferrer">github.com/Nuelverse</a>
-            </div>
-            <div class="contact-card">
-              <span class="contact-card__p">Email</span>
-              <a href="mailto:nuelverse@proton.me">nuelverse@proton.me</a>
-            </div>
+          <div class="note n-cream r2">
+            <span class="pin p-blue"></span>
+            <h4>people wearing your team's name</h4>
+            <p>someone joins called <b>Support</b>, or <b>MetaMask Admin</b>, or a near-copy of one of your mods with a
+              swapped letter. i check every username and nickname against patterns you set — on join, and on every
+              rename after.</p>
+            <span class="eg">i flag them for a human by default, so one loose pattern can't sweep up real
+              members.</span>
           </div>
         </div>
 
-        <div class="closer__author" id="author">
-          <p class="author-label">Built by</p>
-          <strong class="author-name">Nuelverse</strong>
-          <p class="author-role">Web3 builder &nbsp;·&nbsp; Community manager</p>
-          <div class="author-links">
-            <a href="https://github.com/Nuelverse" target="_blank" rel="noopener noreferrer" class="author-link">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                stroke-linejoin="round" aria-hidden="true">
-                <path
-                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-              </svg>
-              GitHub
-            </a>
-            <a href="https://x.com/nuelverse" target="_blank" rel="noopener noreferrer" class="author-link">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path
-                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.741l7.73-8.835L1.254 2.25H8.08l4.256 5.63 5.908-5.63Zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-              </svg>
-              X / Twitter
-            </a>
-            <a href="https://dune.com/nuelverse" target="_blank" rel="noopener noreferrer" class="author-link">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 2L2 7l10 5 10-5-10-5z" />
-                <path d="M2 17l10 5 10-5" />
-                <path d="M2 12l10 5 10-5" />
-              </svg>
-              Dune
-            </a>
+        <div class="col">
+          <div class="note n-blue r2">
+            <span class="pin p-blue"></span>
+            <h4>live 2FA on anything dangerous</h4>
+            <p>editing the allowlist, granting permissions, changing how i behave — all need a fresh code from your
+              phone, typed right then. a phished account on its own can't reach any of it.</p>
           </div>
-          <p class="author-avail"><em>Available for deployment, customization, and ongoing maintenance.</em></p>
-          <div class="author-footer-links">
-            <a href="https://github.com/Nuelverse/Discord-Shield-Security-Bot" target="_blank"
-              rel="noopener noreferrer">GitHub Repo</a>
-            <span class="afl-dot">·</span>
-            <a href="https://github.com/Nuelverse/Discord-Shield-Security-Bot/blob/main/LICENSE" target="_blank"
-              rel="noopener noreferrer">MIT License</a>
-            <span class="afl-dot">·</span>
-            <a href="https://x.com/nuelverse" target="_blank" rel="noopener noreferrer">@nuelverse</a>
-            <span class="afl-dot">·</span>
-            <a href="mailto:nuelverse@proton.me">nuelverse@proton.me</a>
-            <span class="afl-dot">·</span>
-            <!-- <span>Python · discord.py · SQLite · pyotp</span> -->
+
+          <div class="note n-yellow r1">
+            <span class="pin p-red"></span>
+            <h4>webhooks you didn't approve</h4>
+            <p>deleted the moment they appear. need a real one? open a 30-minute window and i re-arm myself
+              afterwards.</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="note n-yellow r3">
+            <span class="pin p-amber"></span>
+            <h4>a gate for new arrivals</h4>
+            <p>newcomers press Verify and solve a small picture-puzzle before they get a role. the puzzle only exists
+              inside the image, so a script can't read it and answer.</p>
+            <span class="eg">account age, answer speed and attempt limits sit behind it.</span>
+          </div>
+
+          <div class="note n-blue r3">
+            <span class="pin p-amber"></span>
+            <h4>clean posts for official channels</h4>
+            <p>i format your rules, guidelines and announcements as proper embeds — consistent, no broken markdown, no
+              stray pings. and only the people you've named can send them.</p>
           </div>
         </div>
 
       </div>
 
-      <footer class="footer">
-        <div class="container footer__bottom">
-          <span>Discord Shield &nbsp;·&nbsp; MIT License &nbsp;·&nbsp; Built by Nuelverse</span>
-          <a href="https://github.com/Nuelverse/Discord-Shield-Security-Bot" target="_blank"
-            rel="noopener noreferrer">GitHub &rarr;</a>
-        </div>
-      </footer>
+      <div class="note n-cream wide">
+        <span class="pin p-blue"></span>
+        <h4>+ the toolkit underneath</h4>
+        <p>role management, permission audits, member exports, audit logging. all there, all documented.</p>
+      </div>
     </section>
 
-    <script src="script.js"></script>
+    <!-- ============ HOW THE LIST WORKS ============ -->
+    <section>
+      <h2 class="sec">how the list actually works</h2>
+      <p class="seclead">most link filters try to <i>recognise</i> bad domains — which means keeping up with every new
+        one forever, and losing that race by definition. i don't bother. i allow the domains you listed and remove
+        everything else, including links dressed up to slip past simpler filters: percent-encoded, split across lines,
+        wrapped in invisible characters, or spelled with lookalike unicode. five detection passes, one rule underneath
+        all of them — <b>if it's not on your list, it doesn't survive.</b></p>
+    </section>
+
+    <!-- ============ THE INCIDENT ============ -->
+    <section id="incident">
+      <div class="clock">
+        <div class="stamp">03:12 UTC</div>
+        <div class="lab">how it goes</div>
+      </div>
+      <p class="seclead">how a takeover actually runs. a team account gets phished — the session is stolen and the
+        permissions are real, so as far as discord is concerned this is your colleague. <span class="wide-only">left
+          is what the attacker tries, right is what i do about it.</span><span class="narrow-only">swipe through it:
+          what they try, and what i do about it.</span></p>
+
+      <div class="lanes">
+        <div class="lanehead">
+          <div></div>
+          <div class="t">what the attacker tries</div>
+          <div class="t">what i do about it</div>
+        </div>
+
+        <div class="row">
+          <div class="time">03:12</div>
+          <div class="bad"><span class="lk">what they try</span><span class="ico" style="color:#d1554f"><svg>
+                <use href="#m-roles" /></svg></span>a team
+            account is phished. session stolen, permissions intact.</div>
+          <div class="none"><span class="lk">what i do</span>— nothing has gone wrong yet. this really is their account
+            —</div>
+        </div>
+
+        <div class="row">
+          <div class="time">03:13</div>
+          <div class="bad"><span class="lk">what they try</span><span class="ico" style="color:#d1554f"><svg>
+                <use href="#m-msg" /></svg></span>tries to post
+            the link in #announcements, where everyone would trust it.</div>
+          <div class="good"><span class="lk">what i do</span><span class="ico"><svg>
+                <use href="#m-door" /></svg></span>that channel isn't theirs to
+            post in. nothing goes out.</div>
+        </div>
+
+        <div class="row">
+          <div class="time">03:14</div>
+          <div class="bad"><span class="lk">what they try</span><span class="ico" style="color:#d1554f"><svg>
+                <use href="#m-click" /></svg></span>tries
+            <b>/allow-link</b> — to add a fake mint site to your list so it sails past me legitimately.</div>
+          <div class="good"><span class="lk">what i do</span><span class="ico"><svg>
+                <use href="#m-lock" /></svg></span>the command stops and asks for a
+            live 2FA code. it's on a phone in someone else's pocket.</div>
+        </div>
+
+        <div class="row">
+          <div class="time">03:15</div>
+          <div class="bad"><span class="lk">what they try</span>gives up on the list and just posts the link anywhere
+            it can reach.</div>
+          <div class="good"><span class="lk">what i do</span><span class="ico"><svg>
+                <use href="#m-eye" /></svg></span>the list never moved. that domain
+            isn't on it, so it's gone — same as anyone else's.</div>
+        </div>
+
+        <div class="row final">
+          <div class="time">after</div>
+          <div class="bad">the account is still compromised. you still have to go revoke that session.</div>
+          <div class="good"><span class="ico"><svg><use href="#m-book" /></svg></span>the server isn't. and there's a
+            log of every attempt, with the raw string.</div>
+        </div>
+
+        <div class="lanefoot">
+          <div></div>
+          <div class="a">a real account · real permissions · no malware</div>
+          <div class="b">every step needed something the attacker didn't have</div>
+        </div>
+      </div>
+
+      <p class="swipe lanes-hint">
+        <svg width="46" height="12" viewBox="0 0 46 12" fill="none" aria-hidden="true">
+          <path d="M2 6h38" stroke="#d1554f" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 5" />
+          <path d="M36 2l7 4-7 4" stroke="#d1554f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        swipe through the night
+      </p>
+
+      <p class="verdict">the attacker had a real account with real permissions. <b>every door still needed something
+          they didn't have.</b></p>
+
+      <div class="anno" style="top:120px">
+        <span>this is the <br>whole argument</span>
+        <svg width="70" height="30" viewBox="0 0 70 30" fill="none">
+          <path d="M3 4c18 12 40 17 62 18" stroke="#d1554f" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M56 17l10 5-10 5" stroke="#d1554f" stroke-width="2.4" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============ PROOF ============ -->
+    <section id="proof">
+      <h2 class="sec">and here it is, actually happening</h2>
+      <p class="seclead">straight out of a real server, nothing staged or mocked up.</p>
+
+      <div class="shots" tabindex="0" role="region" aria-label="Screenshots of Hodor running, scroll sideways">
+        <figure class="shot s-r1" style="--ar: 0.957">
+          <div class="card"><div class="frame"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span><img src="img/shot-catch.png" alt="Log entry showing a blocked phishing link removed from #general"></div>
+          <figcaption>a link that wasn't on the list. gone, logged, with the raw string kept as evidence — and
+            that's my own owner account it caught.</figcaption></div>
+        </figure>
+
+        <figure class="shot s-r2" style="--ar: 0.885">
+          <div class="card"><div class="frame"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span><img src="img/shot-gate.png" alt="Discord modal asking for a 2FA code before whitelisting domains"></div>
+          <figcaption>trying to add a domain to the list. it wants a code off your phone first.</figcaption></div>
+        </figure>
+
+        <figure class="shot s-r3" style="--ar: 1.100">
+          <div class="card"><div class="frame"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span><img src="img/shot-captcha.png" alt="Captcha challenge image with a numeric keypad"></div>
+          <figcaption>the puzzle only exists inside the picture. a script has nothing to read.</figcaption></div>
+        </figure>
+
+        <figure class="shot s-r1" style="--ar: 0.583">
+          <div class="card"><div class="frame"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span><img src="img/shot-nameflag.png" alt="Log entry flagging a member who renamed themselves Support Team"></div>
+          <figcaption>somebody renamed themselves "Support Team". flagged for a human, not banned.</figcaption></div>
+        </figure>
+
+        <figure class="shot s-r3" style="--ar: 0.380">
+          <div class="card"><div class="frame"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span><img src="img/shot-panel.png" alt="The Verify panel a new member sees on joining"></div>
+          <figcaption>what a newcomer meets at the door.</figcaption></div>
+        </figure>
+
+        <figure class="shot s-r2" style="--ar: 1.103">
+          <div class="card"><div class="frame"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span><img src="img/shot-announcement.png" alt="A formatted server rules embed posted in #rules"></div>
+          <figcaption>rules and guidelines, formatted the same way every time.</figcaption></div>
+        </figure>
+      </div>
+
+      <p class="swipe">
+        <svg width="46" height="12" viewBox="0 0 46 12" fill="none" aria-hidden="true">
+          <path d="M2 6h38" stroke="#d1554f" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 5" />
+          <path d="M36 2l7 4-7 4" stroke="#d1554f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        keep going, there's more along
+      </p>
+    </section>
+
+    <!-- ============ NOT A BLACK BOX ============ -->
+    <section>
+      <h2 class="sec">i'm not a black box</h2>
+      <p class="seclead">you're about to hand something your server's permissions. you should be able to see exactly
+        how the lock works before you do.</p>
+
+      <div class="cardwrap">
+        <div class="indexcard">
+          <h3>putting me up</h3>
+          <div class="cmd"><span class="c">$</span> git clone github.com/Nuelverse/hodor</div>
+          <div class="cmd"><span class="c">$</span> cp .env.example .env <span class="c"># your token</span></div>
+          <div class="cmd"><span class="c">$</span> python bot.py</div>
+          <p class="after">then <b>/setup-guild</b> in your server, add your domains, and i'm on.</p>
+        </div>
+
+        <div class="promise">
+          <div class="big">free.
+            <span>open source, MIT</span>
+          </div>
+          <ul>
+            <li>the code is public, MIT licensed</li>
+            <li>it runs on your environment/vps and reports to nobody</li>
+            <li>if you don't like a rule, change it. it's yours.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TAKE ME + CLOSING ============ -->
+    <section class="outro" id="take">
+      <div class="sticky">
+        <h3>take me.</h3>
+        <p>give me the permissions i need and i start immediately. if you get stuck standing me up — the token, 2FA,
+          the verification gate, your allow list — nuel will walk you through it. costs nothing.</p>
+        <a class="tg" href="https://discord.com/users/1039501090917457950" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24">
+            <path d="M19.5 4.6A17 17 0 0 0 15.3 3.3l-.2.4a12.9 12.9 0 0 1 3.7 1.9 15.7 15.7 0 0 0-13.6 0 12.9 12.9 0 0 1 3.7-1.9l-.2-.4A17 17 0 0 0 4.5 4.6C1.8 8.6 1.1 12.5 1.4 16.4A17.2 17.2 0 0 0 6.6 19l1-1.5a11.2 11.2 0 0 1-1.8-.9l.4-.3a12.3 12.3 0 0 0 11.5 0l.4.3a11.2 11.2 0 0 1-1.8.9l1 1.5a17.2 17.2 0 0 0 5.3-2.6c.4-4.5-.7-8.4-2.6-11.8zM8.5 14.1c-1 0-1.9-.9-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1zm7 0c-1 0-1.9-.9-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1z" />
+          </svg>
+          message nuel on Discord
+        </a>
+        <p class="who-is">
+          <span class="who-is__n">nuel<span class="dag">&dagger;</span></span> — i grow and manage communities across
+          web3 projects, and build the tooling that keeps them running: bots, dashboards, dune analytics.
+        </p>
+      </div>
+
+      <div class="closer">
+        <p class="closing">nothing gets in<br><span class="amb">that you didn't let in.</span></p>
+        <div class="links">
+          <a class="b" href="https://github.com/Nuelverse/Discord-Shield-Security-Bot" target="_blank" rel="noopener">github repo</a>
+          <a href="https://github.com/Nuelverse/Discord-Shield-Security-Bot#setup" target="_blank" rel="noopener">setup guide</a>
+          <a href="https://t.me/Nuelverse" target="_blank" rel="noopener">telegram</a>
+          <a href="https://x.com/nuelverse" target="_blank" rel="noopener">X</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- bump ?v= whenever script.js changes; browsers cache local files hard
+       and a plain refresh will happily keep running the old copy -->
+  <script src="script.js?v=7"></script>
+
 </body>
 
 </html>
