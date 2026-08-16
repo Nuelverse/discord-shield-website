@@ -13,8 +13,8 @@ og-image.png  1200x630
 img/          six product screenshots, real ones
 ```
 
-- **Live:** https://nuelverse.github.io/discord-shield-website
-- **Bot repo:** https://github.com/Nuelverse/Discord-Shield-Security-Bot
+- **Live:** https://nuelverse.github.io/gethodor
+- **Bot repo:** https://github.com/Nuelverse/Hodor
 - **Bot source (local):** `C:\Users\Nuel\Desktop\Discord-Shield`
 
 This replaced an earlier dark brass-and-charcoal marketing page. That version
@@ -116,7 +116,7 @@ memory once produced a page built around the wrong central feature.
 ## Still open
 
 - No section navigation on mobile — the side tabs hide below 1320px.
-- The bot's GitHub repo is still named `Discord-Shield-Security-Bot`; renaming
-  it means updating the links here and the clone command in its README.
+- The bot repo's own `README.md` still carries the old clone URL
+  (`Discord-Shield-Security-Bot`); it needs updating to `Hodor`.
 - The masthead bio mentions panic lockdown while the feature notes don't. A
   reader may take that as an omission rather than a choice.
